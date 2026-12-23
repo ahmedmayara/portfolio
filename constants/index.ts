@@ -116,7 +116,7 @@ export const config: {
   projects: [
     {
       name: "Civian",
-      href: "https://civian.netlify.app",
+      href: "https://civian.app",
       image: "/images/civian.svg",
       alt: "Civian website screenshot",
       description:
