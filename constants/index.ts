@@ -117,7 +117,7 @@ export const config: {
     {
       name: "Civian",
       href: "https://civian.app",
-      image: "/images/civian.svg",
+      image: "/images/civian.webp",
       alt: "Civian website screenshot",
       description:
         "Civian is an AI-powered resume builder with a real-time editor, using React and TypeScript on the frontend and Hono on Node.js for a type-safe API layer.",
@@ -125,7 +125,7 @@ export const config: {
     {
       name: "shadcn/vue",
       href: "https://www.shadcn-vue.com",
-      image: "/images/shadcn-vue.svg",
+      image: "/images/shadcn-vue.webp",
       alt: "Shadcn Vue website screenshot",
       description:
         "An unofficial, community-led Vue port of shadcn/ui. This project was born out of the need for a similar project for the Vue ecosystem.",
@@ -133,7 +133,7 @@ export const config: {
     {
       name: "Devoxys",
       href: "https://www.devoxys.com",
-      image: "/images/devoxys.svg",
+      image: "/images/devoxys.webp",
       alt: "Devoxys website screenshot",
       description:
         "Discover Devoxys: Your Strategic Partner in AI, Automation, and Logistics Optimization",
@@ -141,7 +141,7 @@ export const config: {
     {
       name: "SheapIt International",
       href: "https://sheap-it.vercel.app",
-      image: "/images/sheapit-international.svg",
+      image: "/images/sheapit-international.webp",
       alt: "Sheapit International website screenshot",
       description:
         "Sheapit is a flagship solution, a revolutionary freight exchange platform connecting shippers and carriers with unmatched efficiency.",
@@ -149,7 +149,7 @@ export const config: {
     {
       name: "SheapIt Tunisia",
       href: "https://sheapit-local.vercel.app",
-      image: "/images/sheapit-international.svg",
+      image: "/images/sheapit-tunisia.webp",
       alt: "Sheapit Tunisia website screenshot",
       description:
         "The local version of Sheapit, a freight exchange platform tailored for Tunisia, connecting shippers and carriers with unmatched efficiency.",
@@ -157,7 +157,7 @@ export const config: {
     {
       name: "Oladoc",
       href: "https://oladoc.vercel.app",
-      image: "/images/oladoc.svg",
+      image: "/images/oladoc.webp",
       alt: "Oladoc website screenshot",
       description:
         "Oladoc is a platform that connects patients with doctors and helps them book appointments online.",
