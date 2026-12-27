@@ -29,6 +29,8 @@ export const config: {
     image: string;
     alt: string;
     description: string;
+    /** Gives the project a full-width card with a button for each link. */
+    links?: { label: string; href: string }[];
   }[];
   skills: SkillCategory[];
 } = {
@@ -114,6 +116,18 @@ export const config: {
     },
   ],
   projects: [
+    {
+      name: "Blushi",
+      href: "https://blushi.pages.dev",
+      image: "/images/blushi-cover.webp",
+      alt: "The Blushi website next to two phones running the app",
+      description:
+        "A cycle tracker you raise together: a little friend who feels your cycle with you, and a gentle way for your partner to show up. Built with React Native, Expo and Supabase.",
+      links: [
+        { label: "Website", href: "https://blushi.pages.dev" },
+        { label: "Journey", href: "https://blushi-journey.pages.dev" },
+      ],
+    },
     {
       name: "Civian",
       href: "https://civian.app",
